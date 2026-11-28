@@ -1,7 +1,7 @@
 'use strict';
 const KEY='neonTraining.v1';
 const START=new Date(2026,10,28), DAYS=49;
-const TYPES=['Push 1','Pull 1','Legs 1','Push 2','Pull 2','Legs 2','Rest'];
+const TYPES=['Push 2','Pull 2','Legs 2','Push 1','Pull 1','Legs 1','Rest'];
 const COLOR={Push:'#ff7eb6',Pull:'#4de1d2',Legs:'#ffa552',Rest:'#c9b6ff'};
 const RIR=[3,2,2,2,1,1,4], RIRTXT=['3','2','2','2','1–2','1','4+'];
 const FOCUS=['Find your weights','Add reps','Add weight','Add reps','Add weight + sets','Peak: add reps','Deload'];
